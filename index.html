@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="PDF, image and file conversion tools that run entirely in the browser." />
+    <title>naal-tools</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/demo/style.css" />
+    <script type="module" src="/demo/main.ts"></script>
+  </head>
+  <body>
+    <main>
+      <h1>naal-tools</h1>
+      <p>Files are processed on this device and are not uploaded.</p>
+      <form id="form">
+        <label>Tool <select id="tool"></select></label>
+        <label>Files <input id="files" type="file" required /></label>
+        <div id="options"></div>
+        <div class="actions">
+          <button id="run">Run</button>
+          <button id="stop" type="button" hidden>Stop</button>
+          <progress id="progress" max="1" hidden aria-label="Progress"></progress>
+        </div>
+      </form>
+      <p id="error" role="alert"></p>
+      <ul id="results" aria-live="polite"></ul>
+    </main>
+  </body>
+</html>

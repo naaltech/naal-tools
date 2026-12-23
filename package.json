@@ -1,0 +1,32 @@
+{
+  "name": "naal-tools",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Private PDF, image and file conversion tools that run entirely in the browser. No uploads, no server.",
+  "license": "MIT",
+  "repository": "github:naaltech/naal-tools",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@cantoo/pdf-lib": "^2.11.1",
+    "@ffmpeg/core": "^0.13.0",
+    "fflate": "^0.8.4",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.9",
+    "pdfjs-dist": "^6.5.438",
+    "wawoff2": "^2.0.1"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "vite": "^8.4.5"
+  }
+}
